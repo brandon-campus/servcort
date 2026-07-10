@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cortinas Metálicas en 24hs | Fábrica Propia | Servimás - CABA</title>
+  <meta name="description" content="Fábrica propia de cortinas metálicas en Buenos Aires. Fabricación e instalación en 24 horas. +14 años de trayectoria. CABA y Gran Buenos Aires.">
+  <meta property="og:title" content="Cortinas Metálicas en 24hs | Fábrica Propia | Servimás - CABA">
+  <meta property="og:description" content="Somos fábrica propia. Sin intermediarios, sin esperas. Cortinas metálicas listas e instaladas en 24hs en CABA y GBA.">
+  <meta property="og:type" content="website">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16678975996"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-16678975996');
+    /* ─────────────────────────────────────────────────────────────────
+       REEMPLAZAR: Label de conversión de Google Ads
+       Obtenelo en: Google Ads → Objetivos → Conversiones → [acción]
+       → "Ver fragmento de código". El label es la parte después del
+       slash. Ej: 'AW-16678975996/AbCdEfGhIjKl' → label = 'AbCdEfGhIjKl'
+    ───────────────────────────────────────────────────────────────── */
+    var CONVERSION_LABEL = 'REEMPLAZAR_CON_LABEL_DE_GOOGLE_ADS';
+    window.fireConversion = function() {
+      if (CONVERSION_LABEL === 'REEMPLAZAR_CON_LABEL_DE_GOOGLE_ADS') return;
+      gtag('event', 'conversion', { send_to: 'AW-16678975996/' + CONVERSION_LABEL });
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Barlow', sans-serif; background: #F5F4F0; color: #1A1A1A; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    a { color: inherit; text-decoration: none; }
+    input, select, textarea, button { font-family: inherit; }
+
+    [data-fade] { opacity: 0; transform: translateY(28px); transition: opacity 0.65s ease, transform 0.65s ease; }
+    [data-fade].in { opacity: 1; transform: none; }
+    [data-fade][data-d1] { transition-delay: 0.1s; }
+    [data-fade][data-d2] { transition-delay: 0.2s; }
+    [data-fade][data-d3] { transition-delay: 0.3s; }
+    [data-fade][data-d4] { transition-delay: 0.4s; }
+
+    @keyframes heroIn { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+    @keyframes pulseWA { 0%, 100% { box-shadow: 0 4px 24px rgba(37,211,102,0.55); } 50% { box-shadow: 0 4px 40px rgba(37,211,102,0.15); } }
+    @keyframes floatBtn { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+
+    @media (max-width: 960px) {
+      .nav-links { display: none !important; }
+      .hero-hl { font-size: 58px !important; }
+      .why-grid { grid-template-columns: repeat(2, 1fr) !important; }
+      .svc-grid { grid-template-columns: 1fr !important; }
+      .proc-grid { grid-template-columns: repeat(2, 1fr) !important; }
+      .cat-grid { grid-template-columns: repeat(2, 1fr) !important; }
+      .gal-grid { grid-template-columns: repeat(2, 1fr) !important; }
+      .stat-grid { grid-template-columns: repeat(3, 1fr) !important; }
+      .test-grid { grid-template-columns: repeat(2, 1fr) !important; }
+      .contact-grid { grid-template-columns: 1fr !important; }
+      .footer-grid { grid-template-columns: 1fr !important; gap: 32px !important; }
+      .hero-ctas { flex-direction: column !important; align-items: flex-start !important; }
+    }
+    @media (max-width: 560px) {
+      .hero-hl { font-size: 44px !important; line-height: 0.95 !important; }
+      .sec-title { font-size: 36px !important; }
+      .why-grid { grid-template-columns: 1fr !important; }
+      .proc-grid { grid-template-columns: 1fr !important; }
+      .cat-grid { grid-template-columns: 1fr !important; }
+      .test-grid { grid-template-columns: 1fr !important; }
+      .stat-grid { grid-template-columns: 1fr !important; text-align: center !important; }
+      .stat-border { border: none !important; }
+    }
+
+    ::-webkit-scrollbar { width: 5px; }
+    ::-webkit-scrollbar-track { background: #1A1A1A; }
+    ::-webkit-scrollbar-thumb { background: #E87722; border-radius: 3px; }
+  </style>
+</helmet>
+
+<div style="min-height: 100vh; position: relative;">
+
+  <!-- ════ HEADER ════════════════════════════════════════════════════ -->
+  <header style="position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(18,18,18,0.97); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid rgba(232,119,34,0.22); height: 64px; display: flex; align-items: center; justify-content: space-between; padding: 0 32px;">
+    <a href="#" style="display: flex; align-items: center; gap: 11px; text-decoration: none; flex-shrink: 0;">
+      <svg width="32" height="32" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="17,1 21.5,9.5 31,9.5 24,15.5 26.5,25 17,20 7.5,25 10,15.5 3,9.5 12.5,9.5" fill="#E87722"></polygon>
+        <circle cx="17" cy="13.5" r="4.5" fill="#121212"></circle>
+        <circle cx="17" cy="13.5" r="1.8" fill="#E87722"></circle>
+      </svg>
+      <div>
+        <div style="font-family: 'Bebas Neue', sans-serif; font-size: 18px; color: #E87722; letter-spacing: 1.5px; line-height: 1.1;">SERVIMÁS</div>
+        <div style="font-family: 'Barlow Condensed', sans-serif; font-size: 9px; color: rgba(255,255,255,0.38); letter-spacing: 2.5px; text-transform: uppercase; line-height: 1;">CORTINAS METÁLICAS</div>
+      </div>
+    </a>
+
+    <nav class="nav-links" style="display: flex; gap: 28px; align-items: center;">
+      <a href="#why" style="color: rgba(255,255,255,0.6); font-size: 13px; font-weight: 600; letter-spacing: 0.8px; text-transform: uppercase; transition: color 0.2s;" style-hover="color: #E87722;">Nosotros</a>
+      <a href="#servicios" style="color: rgba(255,255,255,0.6); font-size: 13px; font-weight: 600; letter-spacing: 0.8px; text-transform: uppercase; transition: color 0.2s;" style-hover="color: #E87722;">Servicios</a>
+      <a href="#catalogo" style="color: rgba(255,255,255,0.6); font-size: 13px; font-weight: 600; letter-spacing: 0.8px; text-transform: uppercase; transition: color 0.2s;" style-hover="color: #E87722;">Catálogo</a>
+      <a href="#faq" style="color: rgba(255,255,255,0.6); font-size: 13px; font-weight: 600; letter-spacing: 0.8px; text-transform: uppercase; transition: color 0.2s;" style-hover="color: #E87722;">FAQ</a>
+    </nav>
+
+    <a href="{{ WA_URL }}" onclick="if(window.fireConversion)window.fireConversion()" target="_blank" rel="noopener"
+       style="display: flex; align-items: center; gap: 8px; background: #25D366; color: white; padding: 9px 18px; border-radius: 5px; font-size: 14px; font-weight: 700; text-decoration: none; transition: background 0.2s; white-space: nowrap; flex-shrink: 0;"
+       style-hover="background: #1ab955;">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>
+      Presupuesto
+    </a>
+  </header>
+  <div style="height: 64px;"></div>
+
+  <!-- ════ HERO ═══════════════════════════════════════════════════════ -->
+  <section style="background: #1A1A1A; background-image: repeating-linear-gradient(-45deg, transparent, transparent 52px, rgba(255,255,255,0.013) 52px, rgba(255,255,255,0.013) 53px); min-height: calc(100vh - 64px); display: flex; align-items: center; padding: 64px 32px; position: relative; overflow: hidden;">
+    <div aria-hidden="true" style="position: absolute; right: -40px; bottom: -20px; font-family: 'Bebas Neue', sans-serif; font-size: 360px; color: rgba(255,255,255,0.022); line-height: 1; pointer-events: none; user-select: none; letter-spacing: -12px;">24H</div>
+    <div style="max-width: 1100px; margin: 0 auto; width: 100%; position: relative; z-index: 1;">
+      <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 22px; animation: heroIn 0.5s ease both;">
+        <div style="width: 28px; height: 3px; background: #E87722; flex-shrink: 0;"></div>
+        <span style="font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; color: #E87722; letter-spacing: 4px; text-transform: uppercase;">BUENOS AIRES · CABA · GBA</span>
+      </div>
+      <h1 class="hero-hl" style="font-family: 'Bebas Neue', sans-serif; font-size: 104px; line-height: 0.92; color: white; letter-spacing: 1px; margin-bottom: 28px; animation: heroIn 0.5s 0.12s ease both;">
+        CORTINAS METÁLICAS<br>
+        PARA TU LOCAL,<br>
+        <span style="color: #E87722;">LISTAS EN 24 HORAS</span>
+      </h1>
+      <p style="font-size: 19px; color: rgba(255,255,255,0.65); max-width: 540px; line-height: 1.6; margin-bottom: 36px; animation: heroIn 0.5s 0.22s ease both;">
+        Somos fábrica propia. Sin intermediarios, sin esperas de semanas. <strong style="color: rgba(255,255,255,0.9);">+14 años</strong> protegiendo comercios en CABA y GBA.
+      </p>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 40px; animation: heroIn 0.5s 0.32s ease both;">
+        <span style="background: rgba(232,119,34,0.12); border: 1px solid rgba(232,119,34,0.4); color: #E87722; padding: 7px 15px; border-radius: 4px; font-size: 12px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase;">Fábrica Propia</span>
+        <span style="background: rgba(232,119,34,0.12); border: 1px solid rgba(232,119,34,0.4); color: #E87722; padding: 7px 15px; border-radius: 4px; font-size: 12px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase;">Entrega en 24hs</span>
+        <span style="background: rgba(232,119,34,0.12); border: 1px solid rgba(232,119,34,0.4); color: #E87722; padding: 7px 15px; border-radius: 4px; font-size: 12px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase;">+14 Años de Trayectoria</span>
+      </div>
+      <div class="hero-ctas" style="display: flex; flex-wrap: wrap; gap: 14px; animation: heroIn 0.5s 0.42s ease both;">
+        <a href="{{ WA_URL }}" onclick="if(window.fireConversion)window.fireConversion()" target="_blank" rel="noopener"
+           style="display: inline-flex; align-items: center; gap: 10px; background: #25D366; color: white; padding: 17px 30px; border-radius: 6px; font-size: 16px; font-weight: 700; text-decoration: none; animation: pulseWA 3s 2s infinite; transition: background 0.2s;"
+           style-hover="background: #1ab955;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>
+          Pedí tu Presupuesto por WhatsApp
+        </a>
+        <a href="#catalogo"
+           style="display: inline-flex; align-items: center; gap: 8px; background: transparent; color: white; padding: 17px 30px; border-radius: 6px; font-size: 16px; font-weight: 700; text-decoration: none; border: 2px solid rgba(255,255,255,0.25); transition: background 0.2s, border-color 0.2s;"
+           style-hover="background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.5);">
+          Ver Catálogo →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ POR QUÉ SERVIMÁS ════════════════════════════════════════════ -->
+  <section id="why" style="background: #F5F4F0; padding: 88px 32px;">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <div data-fade="" style="margin-bottom: 52px;">
+        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
+          <div style="width: 28px; height: 3px; background: #E87722;"></div>
+          <span style="font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; color: #E87722; letter-spacing: 4px; text-transform: uppercase;">DIFERENCIAL</span>
+        </div>
+        <h2 class="sec-title" style="font-family: 'Bebas Neue', sans-serif; font-size: 58px; color: #1A1A1A; line-height: 1; letter-spacing: 0.5px;">¿Por Qué Elegir Servimás?</h2>
+      </div>
+      <div class="why-grid" style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px;">
+
+        <div data-fade="" data-d1="" style="background: white; border: 1px solid #E8E8E5; border-top: 4px solid #E87722; padding: 28px 22px; transition: transform 0.25s, box-shadow 0.25s;" style-hover="transform: translateY(-4px); box-shadow: 0 12px 36px rgba(0,0,0,0.09);">
+          <div style="width: 42px; height: 42px; background: rgba(232,119,34,0.1); border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E87722" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="7" width="20" height="14" rx="1"></rect><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"></path><line x1="12" y1="12" x2="12" y2="16"></line><line x1="10" y1="14" x2="14" y2="14"></line></svg>
+          </div>
+          <h3 style="font-family: 'Barlow Condensed', sans-serif; font-size: 17px; font-weight: 800; color: #1A1A1A; letter-spacing: 0.3px; margin-bottom: 8px; text-transform: uppercase;">Fábrica Propia</h3>
+          <p style="font-size: 13.5px; color: #777; line-height: 1.6;">Fabricamos cada cortina nosotros mismos. Control total de calidad, sin depender de stock ajeno.</p>
+        </div>
+
+        <div data-fade="" data-d2="" style="background: white; border: 1px solid #E8E8E5; border-top: 4px solid #E87722; padding: 28px 22px; transition: transform 0.25s, box-shadow 0.25s;" style-hover="transform: translateY(-4px); box-shadow: 0 12px 36px rgba(0,0,0,0.09);">
+          <div style="width: 42px; height: 42px; background: rgba(232,119,34,0.1); border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E87722" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          </div>
+          <h3 style="font-family: 'Barlow Condensed', sans-serif; font-size: 17px; font-weight: 800; color: #1A1A1A; letter-spacing: 0.3px; margin-bottom: 8px; text-transform: uppercase;">Entrega en 24 Horas</h3>
+          <p style="font-size: 13.5px; color: #777; line-height: 1.6;">Al ser fábrica, no tenemos los tiempos de un revendedor. Tu cortina lista en menos de un día.</p>
+        </div>
+
+        <div data-fade="" data-d3="" style="background: white; border: 1px solid #E8E8E5; border-top: 4px solid #E87722; padding: 28px 22px; transition: transform 0.25s, box-shadow 0.25s;" style-hover="transform: translateY(-4px); box-shadow: 0 12px 36px rgba(0,0,0,0.09);">
+          <div style="width: 42px; height: 42px; background: rgba(232,119,34,0.1); border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E87722" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <h3 style="font-family: 'Barlow Condensed', sans-serif; font-size: 17px; font-weight: 800; color: #1A1A1A; letter-spacing: 0.3px; margin-bottom: 8px; text-transform: uppercase;">+14 Años</h3>
+          <p style="font-size: 13.5px; color: #777; line-height: 1.6;">Más de una década resolviendo la seguridad de comercios en Buenos Aires.</p>
+        </div>
+
+        <div data-fade="" data-d3="" style="background: white; border: 1px solid #E8E8E5; border-top: 4px solid #E87722; padding: 28px 22px; transition: transform 0.25s, box-shadow 0.25s;" style-hover="transform: translateY(-4px); box-shadow: 0 12px 36px rgba(0,0,0,0.09);">
+          <div style="width: 42px; height: 42px; background: rgba(232,119,34,0.1); border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E87722" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"></path></svg>
+          </div>
+          <h3 style="font-family: 'Barlow Condensed', sans-serif; font-size: 17px; font-weight: 800; color: #1A1A1A; letter-spacing: 0.3px; margin-bottom: 8px; text-transform: uppercase;">Instalación Propia</h3>
+          <p style="font-size: 13.5px; color: #777; line-height: 1.6;">Equipo propio de instalación, sin subcontratar terceros improvisados.</p>
+        </div>
+
+        <div data-fade="" data-d4="" style="background: #1A1A1A; border: 1px solid #1A1A1A; border-top: 4px solid #E87722; padding: 28px 22px; transition: transform 0.25s, box-shadow 0.25s;" style-hover="transform: translateY(-4px); box-shadow: 0 12px 36px rgba(0,0,0,0.25);">
+          <div style="width: 42px; height: 42px; background: rgba(232,119,34,0.15); border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E87722" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"></path></svg>
+          </div>
+          <h3 style="font-family: 'Barlow Condensed', sans-serif; font-size: 17px; font-weight: 800; color: white; letter-spacing: 0.3px; margin-bottom: 8px; text-transform: uppercase;">Atención Directa</h3>
+          <p style="font-size: 13.5px; color: rgba(255,255,255,0.5); line-height: 1.6;">Hablás directo con quien fabrica e instala, sin intermediarios ni vueltas.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ SERVICIOS ══════════════════════════════════════════════════ -->
+  <section id="servicios" style="background: #1A1A1A; padding: 88px 32px;">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <div data-fade="" style="margin-bottom: 52px;">
+        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
+          <div style="width: 28px; height: 3px; background: #E87722;"></div>
+          <span style="font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; color: #E87722; letter-spacing: 4px; text-transform: uppercase;">SERVICIOS</span>
+        </div>
+        <h2 class="sec-title" style="font-family: 'Bebas Neue', sans-serif; font-size: 58px; color: white; line-height: 1; letter-spacing: 0.5px;">Soluciones para Cada<br>Tipo de Negocio</h2>
+      </div>
+      <div class="svc-grid" style="display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 18px;">
+
+        <div data-fade="" data-d1="" style="background: #E87722; padding: 40px 32px; position: relative; overflow: hidden; transition: transform 0.25s, box-shadow 0.25s;" style-hover="transform: translateY(-4px); box-shadow: 0 20px 48px rgba(232,119,34,0.28);">
+          <div aria-hidden="true" style="position: absolute; right: -20px; top: -10px; font-family: 'Bebas Neue', sans-serif; font-size: 140px; color: rgba(0,0,0,0.07); line-height: 1; pointer-events: none; user-select: none;">CM</div>
+          <div style="position: absolute; top: 14px; right: 14px; background: rgba(0,0,0,0.14); padding: 4px 10px; border-radius: 3px;">
+            <span style="font-size: 10px; font-weight: 700; color: rgba(0,0,0,0.55); letter-spacing: 1.5px; text-transform: uppercase;">RECOMENDADO</span>
+          </div>
+          <div style="width: 46px; height: 46px; background: rgba(0,0,0,0.1); border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 18px;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="rgba(0,0,0,0.55)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+          </div>
+          <h3 style="font-family: 'Bebas Neue', sans-serif; font-size: 32px; color: #1A1A1A; letter-spacing: 0.5px; line-height: 1; margin-bottom: 12px;">Cortinas Metálicas Comerciales</h3>
+          <p style="font-size: 15px; color: rgba(0,0,0,0.68); line-height: 1.6; margin-bottom: 28px;">Locales, negocios, oficinas y galerías. Cortinas ciegas, microperforadas o con puerta de escape, fabricadas a medida y listas en 24hs.</p>
+          <a href="{{ WA_URL }}" onclick="if(window.fireConversion)window.fireConversion()" target="_blank" rel="noopener"
+             style="display: inline-flex; align-items: center; gap: 8px; background: #1A1A1A; color: white; padding: 13px 22px; border-radius: 5px; font-size: 14px; font-weight: 700; text-decoration: none; transition: background 0.2s;"
+             style-hover="background: #2d2d2d;">
+            Solicitar Presupuesto →
+          </a>
+        </div>
+
+        <div data-fade="" data-d2="" style="background: #242424; border: 1px solid rgba(255,255,255,0.07); padding: 36px 28px; transition: transform 0.25s, box-shadow 0.25s;" style-hover="transform: translateY(-4px); box-shadow: 0 20px 48px rgba(0,0,0,0.3);">
+          <div style="width: 42px; height: 42px; background: rgba(232,119,34,0.1); border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E87722" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+          </div>
+          <h3 style="font-family: 'Bebas Neue', sans-serif; font-size: 26px; color: white; letter-spacing: 0.5px; line-height: 1.1; margin-bottom: 10px;">Cortinas Metálicas Residenciales</h3>
+          <p style="font-size: 14px; color: rgba(255,255,255,0.5); line-height: 1.6; margin-bottom: 24px;">Para garages y entradas de casas. Terminaciones prolijas y opción de motorización.</p>
+          <a href="{{ WA_URL }}" onclick="if(window.fireConversion)window.fireConversion()" target="_blank" rel="noopener"
+             style="display: inline-flex; align-items: center; gap: 8px; background: transparent; color: #E87722; padding: 11px 18px; border-radius: 5px; font-size: 13px; font-weight: 700; text-decoration: none; border: 1.5px solid rgba(232,119,34,0.4); transition: background 0.2s, border-color 0.2s;"
+             style-hover="background: rgba(232,119,34,0.08); border-color: #E87722;">
+            Solicitar Presupuesto →
+          </a>
+        </div>
+
+        <div data-fade="" data-d3="" style="background: #242424; border: 1px solid rgba(255,255,255,0.07); padding: 36px 28px; transition: transform 0.25s, box-shadow 0.25s;" style-hover="transform: translateY(-4px); box-shadow: 0 20px 48px rgba(0,0,0,0.3);">
+          <div style="width: 42px; height: 42px; background: rgba(232,119,34,0.1); border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E87722" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+          </div>
+          <h3 style="font-family: 'Bebas Neue', sans-serif; font-size: 26px; color: white; letter-spacing: 0.5px; line-height: 1.1; margin-bottom: 10px;">Cortinas Metálicas Industriales</h3>
+          <p style="font-size: 14px; color: rgba(255,255,255,0.5); line-height: 1.6; margin-bottom: 24px;">Para galpones y depósitos. Resistencia y grandes dimensiones, fabricación a medida.</p>
+          <a href="{{ WA_URL }}" onclick="if(window.fireConversion)window.fireConversion()" target="_blank" rel="noopener"
+             style="display: inline-flex; align-items: center; gap: 8px; background: transparent; color: #E87722; padding: 11px 18px; border-radius: 5px; font-size: 13px; font-weight: 700; text-decoration: none; border: 1.5px solid rgba(232,119,34,0.4); transition: background 0.2s, border-color 0.2s;"
+             style-hover="background: rgba(232,119,34,0.08); border-color: #E87722;">
+            Solicitar Presupuesto →
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ CÓMO TRABAJAMOS ═════════════════════════════════════════════ -->
+  <section id="proceso" style="background: #F5F4F0; padding: 88px 32px; border-top: 4px solid #E87722;">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <div data-fade="" style="margin-bottom: 52px;">
+        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
+          <div style="width: 28px; height: 3px; background: #E87722;"></div>
+          <span style="font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; color: #E87722; letter-spacing: 4px; text-transform: uppercase;">PROCESO</span>
+        </div>
+        <h2 class="sec-title" style="font-family: 'Bebas Neue', sans-serif; font-size: 58px; color: #1A1A1A; line-height: 1; letter-spacing: 0.5px;">De la Medición a la Instalación<br>en 24 Horas</h2>
+      </div>
+      <div class="proc-grid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; background: rgba(0,0,0,0.07);">
+
+        <div data-fade="" data-d1="" style="background: #F5F4F0; padding: 36px 28px;">
+          <div style="font-family: 'Bebas Neue', sans-serif; font-size: 76px; color: rgba(232,119,34,0.14); line-height: 1; margin-bottom: -6px;">01</div>
+          <h3 style="font-family: 'Barlow Condensed', sans-serif; font-size: 20px; font-weight: 800; color: #1A1A1A; text-transform: uppercase; margin-bottom: 10px;">Nos escribís</h3>
+          <p style="font-size: 14px; color: #666; line-height: 1.6;">Contanos las medidas y el tipo de local por WhatsApp.</p>
+        </div>
+
+        <div data-fade="" data-d2="" style="background: #F5F4F0; padding: 36px 28px;">
+          <div style="font-family: 'Bebas Neue', sans-serif; font-size: 76px; color: rgba(232,119,34,0.14); line-height: 1; margin-bottom: -6px;">02</div>
+          <h3 style="font-family: 'Barlow Condensed', sans-serif; font-size: 20px; font-weight: 800; color: #1A1A1A; text-transform: uppercase; margin-bottom: 10px;">Cotizamos al toque</h3>
+          <p style="font-size: 14px; color: #666; line-height: 1.6;">Te pasamos precio y tiempo de entrega, sin vueltas.</p>
+        </div>
+
+        <div data-fade="" data-d3="" style="background: #E87722; padding: 36px 28px;">
+          <div style="font-family: 'Bebas Neue', sans-serif; font-size: 76px; color: rgba(0,0,0,0.1); line-height: 1; margin-bottom: -6px;">03</div>
+          <h3 style="font-family: 'Barlow Condensed', sans-serif; font-size: 20px; font-weight: 800; color: #1A1A1A; text-transform: uppercase; margin-bottom: 10px;">Fabricamos</h3>
+          <p style="font-size: 14px; color: rgba(0,0,0,0.62); line-height: 1.6;">Al ser fábrica propia, no dependemos de stock de terceros.</p>
+        </div>
+
+        <div data-fade="" data-d4="" style="background: #1A1A1A; padding: 36px 28px;">
+          <div style="font-family: 'Bebas Neue', sans-serif; font-size: 76px; color: rgba(232,119,34,0.2); line-height: 1; margin-bottom: -6px;">04</div>
+          <h3 style="font-family: 'Barlow Condensed', sans-serif; font-size: 20px; font-weight: 800; color: white; text-transform: uppercase; margin-bottom: 10px;">Instalamos</h3>
+          <p style="font-size: 14px; color: rgba(255,255,255,0.5); line-height: 1.6;">Nuestro equipo la instala y la deja funcionando el mismo día.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ CATÁLOGO ═══════════════════════════════════════════════════ -->
+  <!-- PLACEHOLDER: Reemplazar imágenes con fotos reales de productos -->
+  <section id="catalogo" style="background: #1A1A1A; padding: 88px 32px;">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <div data-fade="" style="margin-bottom: 52px;">
+        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
+          <div style="width: 28px; height: 3px; background: #E87722;"></div>
+          <span style="font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; color: #E87722; letter-spacing: 4px; text-transform: uppercase;">CATÁLOGO</span>
+        </div>
+        <h2 class="sec-title" style="font-family: 'Bebas Neue', sans-serif; font-size: 58px; color: white; line-height: 1; letter-spacing: 0.5px;">Nuestras Cortinas Metálicas</h2>
+      </div>
+      <div class="cat-grid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;">
+
+        <div data-fade="" data-d1="" style="background: #242424; overflow: hidden; transition: transform 0.25s;" style-hover="transform: translateY(-4px);">
+          <div style="width: 100%; height: 175px; background: repeating-linear-gradient(45deg, #2A2A2A, #2A2A2A 5px, #1E1E1E 5px, #1E1E1E 10px); display: flex; align-items: center; justify-content: center; position: relative;">
+            <div style="text-align: center; font-family: monospace; font-size: 10px; color: rgba(255,255,255,0.25); line-height: 2; pointer-events: none;">[ FOTO PRODUCTO ]<br>Cortina Ciega</div>
+          </div>
+          <div style="padding: 20px;">
+            <h4 style="font-family: 'Barlow Condensed', sans-serif; font-size: 17px; font-weight: 800; color: white; text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 8px;">Cortina Ciega</h4>
+            <p style="font-size: 13px; color: rgba(255,255,255,0.45); line-height: 1.55; margin-bottom: 14px;">Máxima seguridad, ideal para locales que buscan opacidad total.</p>
+            <a href="{{ WA_URL }}" onclick="if(window.fireConversion)window.fireConversion()" target="_blank" rel="noopener" style="font-size: 13px; font-weight: 700; color: #E87722; text-decoration: none; display: flex; align-items: center; gap: 4px;" style-hover="color: #f09030;">Consultar precio →</a>
+          </div>
+        </div>
+
+        <div data-fade="" data-d2="" style="background: #242424; overflow: hidden; transition: transform 0.25s;" style-hover="transform: translateY(-4px);">
+          <div style="width: 100%; height: 175px; background: repeating-linear-gradient(135deg, #2A2A2A, #2A2A2A 5px, #1E1E1E 5px, #1E1E1E 10px); display: flex; align-items: center; justify-content: center;">
+            <div style="text-align: center; font-family: monospace; font-size: 10px; color: rgba(255,255,255,0.25); line-height: 2; pointer-events: none;">[ FOTO PRODUCTO ]<br>Microperforada</div>
+          </div>
+          <div style="padding: 20px;">
+            <h4 style="font-family: 'Barlow Condensed', sans-serif; font-size: 17px; font-weight: 800; color: white; text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 8px;">Cortina Microperforada</h4>
+            <p style="font-size: 13px; color: rgba(255,255,255,0.45); line-height: 1.55; margin-bottom: 14px;">Seguridad con ventilación y visibilidad. Ideal para locales con vidriera.</p>
+            <a href="{{ WA_URL }}" onclick="if(window.fireConversion)window.fireConversion()" target="_blank" rel="noopener" style="font-size: 13px; font-weight: 700; color: #E87722; text-decoration: none; display: flex; align-items: center; gap: 4px;" style-hover="color: #f09030;">Consultar precio →</a>
+          </div>
+        </div>
+
+        <div data-fade="" data-d3="" style="background: #242424; overflow: hidden; transition: transform 0.25s;" style-hover="transform: translateY(-4px);">
+          <div style="width: 100%; height: 175px; background: repeating-linear-gradient(-45deg, #2A2A2A, #2A2A2A 5px, #1E1E1E 5px, #1E1E1E 10px); display: flex; align-items: center; justify-content: center;">
+            <div style="text-align: center; font-family: monospace; font-size: 10px; color: rgba(255,255,255,0.25); line-height: 2; pointer-events: none;">[ FOTO PRODUCTO ]<br>Puerta de Escape</div>
+          </div>
+          <div style="padding: 20px;">
+            <h4 style="font-family: 'Barlow Condensed', sans-serif; font-size: 17px; font-weight: 800; color: white; text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 8px;">Con Puerta de Escape</h4>
+            <p style="font-size: 13px; color: rgba(255,255,255,0.45); line-height: 1.55; margin-bottom: 14px;">Cumple la normativa de salida de emergencia para comercios.</p>
+            <a href="{{ WA_URL }}" onclick="if(window.fireConversion)window.fireConversion()" target="_blank" rel="noopener" style="font-size: 13px; font-weight: 700; color: #E87722; text-decoration: none; display: flex; align-items: center; gap: 4px;" style-hover="color: #f09030;">Consultar precio →</a>
+          </div>
+        </div>
+
+        <div data-fade="" data-d4="" style="background: #242424; overflow: hidden; transition: transform 0.25s;" style-hover="transform: translateY(-4px);">
+          <div style="width: 100%; height: 175px; background: repeating-linear-gradient(90deg, #2A2A2A, #2A2A2A 5px, #1E1E1E 5px, #1E1E1E 10px); display: flex; align-items: center; justify-content: center;">
+            <div style="text-align: center; font-family: monospace; font-size: 10px; color: rgba(255,255,255,0.25); line-height: 2; pointer-events: none;">[ FOTO PRODUCTO ]<br>Motorizada</div>
+          </div>
+          <div style="padding: 20px;">
+            <h4 style="font-family: 'Barlow Condensed', sans-serif; font-size: 17px; font-weight: 800; color: white; text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 8px;">Cortina Motorizada</h4>
+            <p style="font-size: 13px; color: rgba(255,255,255,0.45); line-height: 1.55; margin-bottom: 14px;">Apertura y cierre automático con control remoto.</p>
+            <a href="{{ WA_URL }}" onclick="if(window.fireConversion)window.fireConversion()" target="_blank" rel="noopener" style="font-size: 13px; font-weight: 700; color: #E87722; text-decoration: none; display: flex; align-items: center; gap: 4px;" style-hover="color: #f09030;">Consultar precio →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ GALERÍA ════════════════════════════════════════════════════ -->
+  <!-- PLACEHOLDER: Reemplazar cada celda con fotos reales de trabajos realizados -->
+  <section id="galeria" style="background: #111; padding: 88px 32px;">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <div data-fade="" style="margin-bottom: 52px;">
+        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
+          <div style="width: 28px; height: 3px; background: #E87722;"></div>
+          <span style="font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; color: #E87722; letter-spacing: 4px; text-transform: uppercase;">GALERÍA</span>
+        </div>
+        <h2 class="sec-title" style="font-family: 'Bebas Neue', sans-serif; font-size: 58px; color: white; line-height: 1; letter-spacing: 0.5px;">Trabajos Realizados</h2>
+      </div>
+      <div class="gal-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;">
+
+        <div data-fade="" data-d1="" style="grid-row: span 2; background: repeating-linear-gradient(45deg, #222, #222 6px, #181818 6px, #181818 12px); min-height: 340px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; transition: transform 0.25s;" style-hover="transform: scale(1.015);">
+          <div style="text-align: center; font-family: monospace; font-size: 10px; color: rgba(255,255,255,0.18); line-height: 2; pointer-events: none;">[ instalación local ]<br>Reemplazar con foto real</div>
+          <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, rgba(0,0,0,0.75), transparent); padding: 20px 16px 14px; pointer-events: none;">
+            <span style="font-family: 'Barlow Condensed', sans-serif; font-size: 12px; font-weight: 700; color: white; letter-spacing: 1.5px; text-transform: uppercase;">Local comercial · CABA</span>
+          </div>
+        </div>
+
+        <div data-fade="" data-d2="" style="background: repeating-linear-gradient(135deg, #222, #222 6px, #181818 6px, #181818 12px); min-height: 164px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; transition: transform 0.25s;" style-hover="transform: scale(1.015);">
+          <div style="text-align: center; font-family: monospace; font-size: 10px; color: rgba(255,255,255,0.18); pointer-events: none;">[ instalación ] Reemplazar</div>
+          <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, rgba(0,0,0,0.75), transparent); padding: 14px 14px 10px; pointer-events: none;">
+            <span style="font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; color: white; letter-spacing: 1.5px; text-transform: uppercase;">Garage · GBA</span>
+          </div>
+        </div>
+
+        <div data-fade="" data-d3="" style="background: repeating-linear-gradient(-45deg, #252525, #252525 6px, #1C1C1C 6px, #1C1C1C 12px); min-height: 164px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; transition: transform 0.25s;" style-hover="transform: scale(1.015);">
+          <div style="text-align: center; font-family: monospace; font-size: 10px; color: rgba(255,255,255,0.18); pointer-events: none;">[ instalación ] Reemplazar</div>
+          <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, rgba(0,0,0,0.75), transparent); padding: 14px 14px 10px; pointer-events: none;">
+            <span style="font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; color: white; letter-spacing: 1.5px; text-transform: uppercase;">Comercio · Palermo</span>
+          </div>
+        </div>
+
+        <div data-fade="" data-d2="" style="background: repeating-linear-gradient(0deg, #222, #222 6px, #181818 6px, #181818 12px); min-height: 164px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; transition: transform 0.25s;" style-hover="transform: scale(1.015);">
+          <div style="text-align: center; font-family: monospace; font-size: 10px; color: rgba(255,255,255,0.18); pointer-events: none;">[ instalación ] Reemplazar</div>
+          <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, rgba(0,0,0,0.75), transparent); padding: 14px 14px 10px; pointer-events: none;">
+            <span style="font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; color: white; letter-spacing: 1.5px; text-transform: uppercase;">Galería · Flores</span>
+          </div>
+        </div>
+
+        <div data-fade="" data-d3="" style="background: repeating-linear-gradient(90deg, #222, #222 6px, #181818 6px, #181818 12px); min-height: 164px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; transition: transform 0.25s;" style-hover="transform: scale(1.015);">
+          <div style="text-align: center; font-family: monospace; font-size: 10px; color: rgba(255,255,255,0.18); pointer-events: none;">[ instalación ] Reemplazar</div>
+          <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, rgba(0,0,0,0.75), transparent); padding: 14px 14px 10px; pointer-events: none;">
+            <span style="font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; color: white; letter-spacing: 1.5px; text-transform: uppercase;">Depósito · Mataderos</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ STATS ══════════════════════════════════════════════════════ -->
+  <section style="background: #E87722; padding: 72px 32px;">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <div data-fade="" style="text-align: center; margin-bottom: 52px;">
+        <h2 class="sec-title" style="font-family: 'Bebas Neue', sans-serif; font-size: 52px; color: #1A1A1A; line-height: 1; letter-spacing: 0.5px;">Más de una Década de Trayectoria</h2>
+      </div>
+      <div class="stat-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; text-align: center;">
+        <div data-fade="" data-d1="">
+          <div style="font-family: 'Bebas Neue', sans-serif; font-size: 100px; color: #1A1A1A; line-height: 1; letter-spacing: -2px;">+14</div>
+          <div style="font-family: 'Barlow Condensed', sans-serif; font-size: 15px; font-weight: 700; color: rgba(0,0,0,0.6); letter-spacing: 2.5px; text-transform: uppercase; margin-top: 4px;">Años en el Mercado</div>
+        </div>
+        <div data-fade="" data-d2="" class="stat-border" style="border-left: 1px solid rgba(0,0,0,0.15); border-right: 1px solid rgba(0,0,0,0.15);">
+          <div style="font-family: 'Bebas Neue', sans-serif; font-size: 100px; color: #1A1A1A; line-height: 1; letter-spacing: -2px;">24hs</div>
+          <div style="font-family: 'Barlow Condensed', sans-serif; font-size: 15px; font-weight: 700; color: rgba(0,0,0,0.6); letter-spacing: 2.5px; text-transform: uppercase; margin-top: 4px;">Tiempo de Entrega</div>
+        </div>
+        <div data-fade="" data-d3="">
+          <div style="font-family: 'Bebas Neue', sans-serif; font-size: 100px; color: #1A1A1A; line-height: 1; letter-spacing: -2px;">100%</div>
+          <div style="font-family: 'Barlow Condensed', sans-serif; font-size: 15px; font-weight: 700; color: rgba(0,0,0,0.6); letter-spacing: 2.5px; text-transform: uppercase; margin-top: 4px;">Fábrica Propia</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ TESTIMONIOS ════════════════════════════════════════════════ -->
+  <!-- PLACEHOLDER: Reemplazar con reseñas reales (idealmente de Google Maps) -->
+  <section id="testimonios" style="background: #F5F4F0; padding: 88px 32px;">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <div data-fade="" style="margin-bottom: 52px;">
+        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
+          <div style="width: 28px; height: 3px; background: #E87722;"></div>
+          <span style="font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; color: #E87722; letter-spacing: 4px; text-transform: uppercase;">TESTIMONIOS</span>
+        </div>
+        <h2 class="sec-title" style="font-family: 'Bebas Neue', sans-serif; font-size: 58px; color: #1A1A1A; line-height: 1; letter-spacing: 0.5px;">Lo que Dicen Nuestros Clientes</h2>
+      </div>
+      <div class="test-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
+
+        <div data-fade="" data-d1="" style="background: white; border: 1px solid #E8E8E5; padding: 28px;">
+          <div style="color: #E87722; font-size: 15px; margin-bottom: 16px; letter-spacing: 2px;">★★★★★</div>
+          <p style="font-size: 15px; color: #444; line-height: 1.7; margin-bottom: 20px; font-style: italic;">"Excelente trabajo. Me instalaron la cortina del local en un día, tal como prometieron. Muy prolijos y puntuales."</p>
+          <div style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #F0F0ED; padding-top: 16px;">
+            <div style="width: 38px; height: 38px; background: #E8E8E5; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Barlow Condensed', sans-serif; font-size: 15px; font-weight: 700; color: #999; flex-shrink: 0;">MG</div>
+            <div>
+              <div style="font-weight: 700; font-size: 14px; color: #1A1A1A;">Marcelo G.</div>
+              <div style="font-size: 12px; color: #999;">Comercio · Caballito</div>
+            </div>
+          </div>
+        </div>
+
+        <div data-fade="" data-d2="" style="background: white; border: 1px solid #E8E8E5; padding: 28px;">
+          <div style="color: #E87722; font-size: 15px; margin-bottom: 16px; letter-spacing: 2px;">★★★★★</div>
+          <p style="font-size: 15px; color: #444; line-height: 1.7; margin-bottom: 20px; font-style: italic;">"Llamé a varios y Servimás fue el único que me dio precio y fecha el mismo día. Calidad de primera, los recomiendo."</p>
+          <div style="display: flex; align-items: center; gap: 12px; border-top: 1px solid #F0F0ED; padding-top: 16px;">
+            <div style="width: 38px; height: 38px; background: #E8E8E5; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Barlow Condensed', sans-serif; font-size: 15px; font-weight: 700; color: #999; flex-shrink: 0;">LP</div>
+            <div>
+              <div style="font-weight: 700; font-size: 14px; color: #1A1A1A;">Laura P.</div>
+              <div style="font-size: 12px; color: #999;">Local gastronómico · Palermo</div>
+            </div>
+          </div>
+        </div>
+
+        <div data-fade="" data-d3="" style="background: #1A1A1A; border: 1px solid rgba(255,255,255,0.07); padding: 28px;">
+          <div style="color: #E87722; font-size: 15px; margin-bottom: 16px; letter-spacing: 2px;">★★★★★</div>
+          <p style="font-size: 15px; color: rgba(255,255,255,0.55); line-height: 1.7; margin-bottom: 20px; font-style: italic;">"Trabajo impecable. Ya les encargué tres cortinas para distintos locales. Siempre en tiempo y forma."</p>
+          <div style="display: flex; align-items: center; gap: 12px; border-top: 1px solid rgba(255,255,255,0.08); padding-top: 16px;">
+            <div style="width: 38px; height: 38px; background: rgba(232,119,34,0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Barlow Condensed', sans-serif; font-size: 15px; font-weight: 700; color: #E87722; flex-shrink: 0;">RV</div>
+            <div>
+              <div style="font-weight: 700; font-size: 14px; color: white;">Roberto V.</div>
+              <div style="font-size: 12px; color: rgba(255,255,255,0.4);">Dueño de franquicia · GBA</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ FAQ ═════════════════════════════════════════════════════════ -->
+  <section id="faq" style="background: #1A1A1A; padding: 88px 32px;">
+    <div style="max-width: 760px; margin: 0 auto;">
+      <div data-fade="" style="margin-bottom: 52px;">
+        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
+          <div style="width: 28px; height: 3px; background: #E87722;"></div>
+          <span style="font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; color: #E87722; letter-spacing: 4px; text-transform: uppercase;">FAQ</span>
+        </div>
+        <h2 class="sec-title" style="font-family: 'Bebas Neue', sans-serif; font-size: 58px; color: white; line-height: 1; letter-spacing: 0.5px;">Preguntas Frecuentes</h2>
+      </div>
+      <sc-for list="{{ faqs }}" as="faq" hint-placeholder-count="6">
+        <div style="border-bottom: 1px solid rgba(255,255,255,0.07);">
+          <button onClick="{{ faq.toggle }}" style="width: 100%; background: none; border: none; cursor: pointer; padding: 22px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left;" style-hover="opacity: 0.85;">
+            <span style="font-family: 'Barlow', sans-serif; font-size: 16px; font-weight: 600; color: white; line-height: 1.45; flex: 1;">{{ faq.q }}</span>
+            <span style="font-family: 'Bebas Neue', sans-serif; font-size: 30px; color: #E87722; flex-shrink: 0; line-height: 1; width: 20px; text-align: center;">{{ faq.icon }}</span>
+          </button>
+          <div style="{{ faq.answerStyle }}">
+            <p style="font-size: 15px; color: rgba(255,255,255,0.52); line-height: 1.75; padding-bottom: 4px;">{{ faq.a }}</p>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- ════ CONTACTO ═══════════════════════════════════════════════════ -->
+  <section id="contacto" style="background: #F5F4F0; padding: 88px 32px;">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <div data-fade="" style="margin-bottom: 52px;">
+        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
+          <div style="width: 28px; height: 3px; background: #E87722;"></div>
+          <span style="font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; color: #E87722; letter-spacing: 4px; text-transform: uppercase;">CONTACTO</span>
+        </div>
+        <h2 class="sec-title" style="font-family: 'Bebas Neue', sans-serif; font-size: 58px; color: #1A1A1A; line-height: 1; letter-spacing: 0.5px;">Pedí tu Presupuesto Ahora</h2>
+        <p style="font-size: 18px; color: #777; margin-top: 12px; max-width: 460px; line-height: 1.55;">Fabricamos e instalamos en 24hs. Contanos qué necesitás y te respondemos al toque.</p>
+      </div>
+      <div class="contact-grid" style="display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: start;">
+
+        <!-- Form -->
+        <div data-fade="" data-d1="">
+          <sc-if value="{{ showForm }}" hint-placeholder-val="true">
+            <!-- TODO: Conectar a backend/servicio de email (ej. Formspree, Make, Netlify Forms) -->
+            <form onSubmit="{{ handleSubmit }}" style="display: flex; flex-direction: column; gap: 16px;">
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                <div>
+                  <label style="display: block; font-size: 11px; font-weight: 700; color: #666; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 7px;">Nombre *</label>
+                  <input type="text" name="name" required="" placeholder="Tu nombre"
+                    style="width: 100%; padding: 13px 15px; border: 1.5px solid #DDDDD8; background: white; font-size: 15px; color: #1A1A1A; outline: none; border-radius: 0; transition: border-color 0.2s;"
+                    style-focus="border-color: #E87722;">
+                </div>
+                <div>
+                  <label style="display: block; font-size: 11px; font-weight: 700; color: #666; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 7px;">WhatsApp / Tel *</label>
+                  <input type="tel" name="phone" required="" placeholder="11 XXXX-XXXX"
+                    style="width: 100%; padding: 13px 15px; border: 1.5px solid #DDDDD8; background: white; font-size: 15px; color: #1A1A1A; outline: none; border-radius: 0; transition: border-color 0.2s;"
+                    style-focus="border-color: #E87722;">
+                </div>
+              </div>
+              <div>
+                <label style="display: block; font-size: 11px; font-weight: 700; color: #666; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 7px;">Tipo de Local</label>
+                <select name="type" style="width: 100%; padding: 13px 15px; border: 1.5px solid #DDDDD8; background: white; font-size: 15px; color: #1A1A1A; outline: none; border-radius: 0; appearance: none; transition: border-color 0.2s;" style-focus="border-color: #E87722;">
+                  <option value="Comercial">Comercial (local, negocio, oficina)</option>
+                  <option value="Residencial">Residencial (garage, casa)</option>
+                  <option value="Industrial">Industrial (galpón, depósito)</option>
+                </select>
+              </div>
+              <div>
+                <label style="display: block; font-size: 11px; font-weight: 700; color: #666; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 7px;">Mensaje</label>
+                <textarea name="message" rows="4" placeholder="Medidas aproximadas, ubicación, tipo de cortina..."
+                  style="width: 100%; padding: 13px 15px; border: 1.5px solid #DDDDD8; background: white; font-size: 15px; color: #1A1A1A; outline: none; border-radius: 0; resize: vertical; transition: border-color 0.2s;"
+                  style-focus="border-color: #E87722;"></textarea>
+              </div>
+              <button type="submit"
+                style="background: #E87722; color: white; border: none; padding: 16px 32px; font-size: 16px; font-weight: 700; cursor: pointer; letter-spacing: 0.3px; transition: background 0.2s; border-radius: 0;"
+                style-hover="background: #d06a1a;">
+                Enviar Consulta →
+              </button>
+            </form>
+          </sc-if>
+          <sc-if value="{{ formSubmitted }}" hint-placeholder-val="false">
+            <div style="background: white; border: 2px solid #E87722; padding: 48px 40px; text-align: center;">
+              <div style="width: 54px; height: 54px; background: rgba(232,119,34,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E87722" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </div>
+              <h3 style="font-family: 'Bebas Neue', sans-serif; font-size: 34px; color: #1A1A1A; letter-spacing: 0.5px; margin-bottom: 10px;">¡Consulta Enviada!</h3>
+              <p style="font-size: 15px; color: #777; line-height: 1.65;">Te contactamos en breve. Para una respuesta más rápida, escribinos también por WhatsApp.</p>
+              <a href="{{ WA_URL }}" onclick="if(window.fireConversion)window.fireConversion()" target="_blank" rel="noopener"
+                 style="display: inline-flex; align-items: center; gap: 8px; background: #25D366; color: white; padding: 14px 24px; border-radius: 5px; font-size: 14px; font-weight: 700; text-decoration: none; margin-top: 22px; transition: background 0.2s;"
+                 style-hover="background: #1ab955;">
+                Escribinos por WhatsApp →
+              </a>
+            </div>
+          </sc-if>
+        </div>
+
+        <!-- Contact info + map -->
+        <div data-fade="" data-d2="" style="display: flex; flex-direction: column; gap: 20px;">
+          <div style="background: #1A1A1A; padding: 30px;">
+            <a href="{{ WA_URL }}" onclick="if(window.fireConversion)window.fireConversion()" target="_blank" rel="noopener"
+               style="display: flex; align-items: center; justify-content: center; gap: 10px; background: #25D366; color: white; padding: 17px 24px; font-size: 15px; font-weight: 700; text-decoration: none; margin-bottom: 26px; transition: background 0.2s; border-radius: 4px;"
+               style-hover="background: #1ab955;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>
+              Escribinos por WhatsApp
+            </a>
+            <div style="display: flex; flex-direction: column; gap: 16px;">
+              <div style="display: flex; align-items: flex-start; gap: 12px;">
+                <div style="width: 30px; height: 30px; background: rgba(232,119,34,0.1); border-radius: 5px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E87722" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div>
+                  <div style="font-size: 10px; font-weight: 700; color: rgba(255,255,255,0.28); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 3px;">Dirección</div>
+                  <div style="font-size: 14px; color: rgba(255,255,255,0.65); line-height: 1.5;">Monteagudo 481, C1437 CABA<br>Buenos Aires, Argentina</div>
+                </div>
+              </div>
+              <div style="display: flex; align-items: flex-start; gap: 12px;">
+                <div style="width: 30px; height: 30px; background: rgba(232,119,34,0.1); border-radius: 5px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E87722" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.63a19.79 19.79 0 01-3.07-8.63A2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"></path></svg>
+                </div>
+                <div>
+                  <div style="font-size: 10px; font-weight: 700; color: rgba(255,255,255,0.28); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 3px;">Teléfono</div>
+                  <a href="tel:+5491176030033" style="font-size: 14px; color: rgba(255,255,255,0.65);">+54 9 11 7603-0033</a>
+                </div>
+              </div>
+              <div style="display: flex; align-items: flex-start; gap: 12px;">
+                <div style="width: 30px; height: 30px; background: rgba(232,119,34,0.1); border-radius: 5px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E87722" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <div>
+                  <div style="font-size: 10px; font-weight: 700; color: rgba(255,255,255,0.28); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 3px;">Email</div>
+                  <a href="mailto:info@servimas.com.ar" style="font-size: 14px; color: rgba(255,255,255,0.65);">info@servimas.com.ar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="overflow: hidden; height: 220px;">
+            <iframe src="https://maps.google.com/maps?q=Monteagudo+481,+CABA,+Argentina&output=embed" width="100%" height="220" style="border: 0; display: block; filter: grayscale(25%);" allowfullscreen="" loading="lazy" title="Ubicación Servimás Cortinas Metálicas"></iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ FOOTER ═════════════════════════════════════════════════════ -->
+  <footer style="background: #0D0D0D; padding: 56px 32px 28px; border-top: 3px solid #E87722;">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <div class="footer-grid" style="display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 48px; margin-bottom: 40px;">
+
+        <div>
+          <div style="display: flex; align-items: center; gap: 11px; margin-bottom: 14px;">
+            <svg width="30" height="30" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg"><polygon points="17,1 21.5,9.5 31,9.5 24,15.5 26.5,25 17,20 7.5,25 10,15.5 3,9.5 12.5,9.5" fill="#E87722"></polygon><circle cx="17" cy="13.5" r="4.5" fill="#0D0D0D"></circle><circle cx="17" cy="13.5" r="1.8" fill="#E87722"></circle></svg>
+            <div>
+              <div style="font-family: 'Bebas Neue', sans-serif; font-size: 17px; color: #E87722; letter-spacing: 1.5px; line-height: 1.1;">SERVIMÁS</div>
+              <div style="font-family: 'Barlow Condensed', sans-serif; font-size: 9px; color: rgba(255,255,255,0.3); letter-spacing: 2.5px; text-transform: uppercase; line-height: 1;">CORTINAS METÁLICAS</div>
+            </div>
+          </div>
+          <p style="font-size: 14px; color: rgba(255,255,255,0.35); line-height: 1.75; max-width: 260px;">Fábrica propia de cortinas metálicas en Buenos Aires. Fabricación e instalación en 24hs. +14 años en el mercado. CABA y GBA.</p>
+        </div>
+
+        <div>
+          <div style="font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; color: rgba(255,255,255,0.28); letter-spacing: 2.5px; text-transform: uppercase; margin-bottom: 16px;">Servicios</div>
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            <a href="#servicios" style="font-size: 14px; color: rgba(255,255,255,0.45); transition: color 0.2s;" style-hover="color: #E87722;">Cortinas Comerciales</a>
+            <a href="#servicios" style="font-size: 14px; color: rgba(255,255,255,0.45); transition: color 0.2s;" style-hover="color: #E87722;">Cortinas Residenciales</a>
+            <a href="#servicios" style="font-size: 14px; color: rgba(255,255,255,0.45); transition: color 0.2s;" style-hover="color: #E87722;">Cortinas Industriales</a>
+            <a href="#catalogo" style="font-size: 14px; color: rgba(255,255,255,0.45); transition: color 0.2s;" style-hover="color: #E87722;">Cortinas Motorizadas</a>
+          </div>
+        </div>
+
+        <div>
+          <div style="font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; color: rgba(255,255,255,0.28); letter-spacing: 2.5px; text-transform: uppercase; margin-bottom: 16px;">Contacto</div>
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            <div style="font-size: 14px; color: rgba(255,255,255,0.45);">Monteagudo 481, C1437 CABA</div>
+            <a href="tel:+5491176030033" style="font-size: 14px; color: rgba(255,255,255,0.45); transition: color 0.2s;" style-hover="color: #E87722;">+54 9 11 7603-0033</a>
+            <a href="mailto:info@servimas.com.ar" style="font-size: 14px; color: rgba(255,255,255,0.45); transition: color 0.2s;" style-hover="color: #E87722;">info@servimas.com.ar</a>
+          </div>
+          <a href="{{ WA_URL }}" onclick="if(window.fireConversion)window.fireConversion()" target="_blank" rel="noopener"
+             style="display: inline-flex; align-items: center; gap: 7px; background: #25D366; color: white; padding: 9px 15px; border-radius: 4px; font-size: 13px; font-weight: 700; text-decoration: none; margin-top: 14px; transition: background 0.2s;"
+             style-hover="background: #1ab955;">
+            WhatsApp →
+          </a>
+        </div>
+
+      </div>
+      <div style="border-top: 1px solid rgba(255,255,255,0.06); padding-top: 22px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
+        <span style="font-size: 13px; color: rgba(255,255,255,0.22);">© 2026 Servimás Cortinas Metálicas. CABA y GBA.</span>
+        <span style="font-size: 13px; color: rgba(255,255,255,0.14);">Fabricación e instalación en 24hs</span>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<!-- ════ FLOATING WHATSAPP ══════════════════════════════════════════ -->
+<a href="{{ WA_URL }}" onclick="if(window.fireConversion)window.fireConversion()" target="_blank" rel="noopener"
+   title="Contactar por WhatsApp"
+   style="position: fixed; bottom: 26px; right: 26px; z-index: 200; width: 58px; height: 58px; background: #25D366; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 24px rgba(37,211,102,0.55); animation: floatBtn 3s ease-in-out infinite; transition: transform 0.2s, box-shadow 0.2s; text-decoration: none;"
+   style-hover="transform: scale(1.1); box-shadow: 0 6px 32px rgba(37,211,102,0.7);">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>
+</a>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const WA_URL = 'https://wa.me/5491176030033?text=Hola!%20Quiero%20pedir%20un%20presupuesto%20para%20una%20cortina%20met%C3%A1lica';
+
+const FAQ_DATA = [
+  {
+    q: '¿Cuánto tardan en entregar una cortina metálica?',
+    a: 'Al ser fábrica propia, entregamos en 24 horas o menos en la mayoría de los casos, dependiendo de las medidas y el tipo de cortina.'
+  },
+  {
+    q: '¿Hacen instalación además de la fabricación?',
+    a: 'Sí, contamos con equipo propio de instalación. Fabricamos e instalamos, todo con el mismo equipo.'
+  },
+  {
+    q: '¿Qué zonas cubren?',
+    a: 'Trabajamos en Capital Federal y Gran Buenos Aires. Contactanos por WhatsApp con tu ubicación para confirmar cobertura.'
+  },
+  {
+    q: '¿Hacen cortinas para locales con puerta de escape?',
+    a: 'Sí, fabricamos cortinas con puerta de escape homologada para cumplir con la normativa de salida de emergencia en comercios.'
+  },
+  {
+    q: '¿Puedo automatizar mi cortina actual?',
+    a: 'Sí, podemos evaluar tu cortina existente e instalar un motor para automatizarla.'
+  },
+  {
+    q: '¿Cómo pido un presupuesto?',
+    a: 'Por WhatsApp es lo más rápido — contanos las medidas aproximadas y el tipo de local, y te respondemos con precio y tiempo de entrega.'
+  }
+];
+
+class Component extends DCLogic {
+  state = { openFaq: null, formSubmitted: false };
+
+  componentDidMount() {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.07, rootMargin: '0px 0px -28px 0px' }
+    );
+    document.querySelectorAll('[data-fade]').forEach(el => observer.observe(el));
+  }
+
+  renderVals() {
+    const { openFaq, formSubmitted } = this.state;
+
+    const faqs = FAQ_DATA.map((item, i) => ({
+      q: item.q,
+      a: item.a,
+      icon: openFaq === i ? '−' : '+',
+      answerStyle: openFaq === i
+        ? 'max-height: 280px; opacity: 1; padding: 0 0 22px 0; overflow: hidden; transition: max-height 0.35s ease, opacity 0.25s ease, padding 0.25s ease;'
+        : 'max-height: 0; opacity: 0; padding: 0; overflow: hidden; transition: max-height 0.35s ease, opacity 0.25s ease, padding 0.25s ease;',
+      toggle: () => this.setState({ openFaq: openFaq === i ? null : i })
+    }));
+
+    const handleSubmit = (e) => {
+      e.preventDefault();
+      if (typeof window.fireConversion === 'function') window.fireConversion();
+      this.setState({ formSubmitted: true });
+    };
+
+    return {
+      WA_URL,
+      faqs,
+      formSubmitted,
+      showForm: !formSubmitted,
+      handleSubmit
+    };
+  }
+}
+</script>
+</body>
+</html>
